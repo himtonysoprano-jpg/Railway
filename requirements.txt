@@ -1,0 +1,9 @@
+# FastAPI stack
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# Media extraction (2026+; bump floor as releases ship)
+yt-dlp>=2026.1.0
+
+# Request validation
+pydantic>=2.10.0
